@@ -11,7 +11,7 @@ A standard config file would look like this:
       "generate_assets": true,
       "color": "#7F76D1"
     }
-  },
+  }
 }
 ```
 
