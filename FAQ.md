@@ -4,7 +4,7 @@ A. Currently, we have support for LibCD, NBT Crafting, and REI. We may add more 
 
 ### Q. Why limit tables to 9x9? Why recommend limiting to 5x5?
 
-A. Item slots are programmed to be a certain size in GUIs, and there's not much we can do about that. On top of that, the project leads have personal ideas about how to design a good modpack, and while we *really* don't like 9x9 tables, they've become a given in expert packs so we basically need to provide support for them. Just be aware that when you set a table to be 9x9, what your player will see is this:
+A. Item slots are programmed to be a certain size in GUIs, and there's not much we can do about that. On top of that, the project leads have personal ideas about how to design a good modpack, and while we *really* don't like 9x9 tables, they've become a given in expert packs so we basically need to provide support for them. Just be aware that when you set a table to be 9x9, what your player will likely see is this:
 
 ![](https://cdn.discordapp.com/attachments/635610913235402762/639704905258500106/unknown.png)
 
