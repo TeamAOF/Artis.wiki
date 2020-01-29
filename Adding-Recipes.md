@@ -13,7 +13,7 @@ The `type` field in a recipe JSON will be the ID of the table immediately append
 The key difference in an Artis recipe is the existence of the `catalyst` and `cost` fields. The `catalyst` field takes a standard ingredient, and `cost` takes a number. These are used for the catalyst and its cost as described above.
 
 ## LibCD
-Tables are accessed through the `ArtisTweaker` object passed to tweaker scripts. To access a certain table's tweaker, you must call `ArtisTweaker.get(tableId)`. After that, you can call that table's tweaker `addShaped`, `addDictShaped`, and `addShapeless` methods, like the standard `RecipeTweaker.addShaped`, `RecipeTweaker.addDictShaped`, and `RecipeTweaker.addShapeless` methods. Each of the methods have a final `Object` ingredient and `int` cost parameter to set catalyst requirements. The catalyst ingredient and cost are used as described above.
+Tables are accessed through the `ArtisTweaker` object passed to tweaker scripts. To obtain an instance of `ArtisTweaker` you must first create a variable `var ArtisTweaker = libcd.require("artis.recipe.ArtisTweaker")`. To access a certain table's tweaker, you must then call `ArtisTweaker.get(tableId)`. After that, you can call that table's tweaker `addShaped`, `addDictShaped`, and `addShapeless` methods, like the standard `RecipeTweaker.addShaped`, `RecipeTweaker.addDictShaped`, and `RecipeTweaker.addShapeless` methods. Each of the methods have a final `Object` ingredient and `int` cost parameter to set catalyst requirements. The catalyst ingredient and cost are used as described above.
 
 ## Sample Code
 Both of these sample code sets will be for a table registered as `artis:test_table`.
