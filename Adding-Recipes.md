@@ -13,7 +13,7 @@ The `type` field in a recipe JSON will be the ID of the table immediately append
 The key difference in an Artis recipe is the existence of the `catalyst` and `cost` fields. The `catalyst` field takes a standard ingredient, and `cost` takes a number. These are used for the catalyst and its cost as described above.
 
 ## LibCD
-Tables are accessed through the `ArtisTweaker` object passed to tweaker scripts. To use `ArtisTweaker` you must first create a variable `var ArtisTweaker` and set it to `libcd.require("artis.recipe.ArtisTweaker")`. To access a certain table's tweaker, you must then call `ArtisTweaker.get(tableId)`. After that, you can call that table's tweaker `addShaped`, `addDictShaped`, and `addShapeless` methods, like the standard `RecipeTweaker.addShaped`, `RecipeTweaker.addDictShaped`, and `RecipeTweaker.addShapeless` methods. Each of the methods have a final `Object` ingredient and `int` cost parameter to set catalyst requirements. The catalyst ingredient and cost are used as described above.
+Tables are accessed through the LibCD import system, with separate imports for each table. The import string must be `artis.ArtisTweaker@` followed by the ID of the table. For a table named `artis:test_table`, you would create a variable `var TableTweaker = libcd.import("artis.ArtisTweaker@libcd:test_table");`. After that, you can call that table's tweaker `addShaped`, `addDictShaped`, and `addShapeless` methods, like the standard `RecipeTweaker.addShaped`, `RecipeTweaker.addDictShaped`, and `RecipeTweaker.addShapeless` methods. Each of the methods have an additional `Object` ingredient and `int` cost parameter to set catalyst requirements. The catalyst ingredient and cost are used as described above.
 
 ## Sample Code
 Both of these sample code sets will be for a table registered as `artis:test_table`.
@@ -44,8 +44,7 @@ At file `data/artis/recipes/crafting_test.json`:
 
 At file `data/artis/tweakers/tweaker_test.js`:
 ```js
-var ArtisTweaker = libcd.require("artis.recipe.ArtisTweaker");
-var TableTweaker = ArtisTweaker.get("artis:test_table");
+var TableTweaker = libcd.require("artis.ArtisTweaker@artis:test_table");
 
 TableTweaker.addShaped([["minecraft:iron_ingot", "minecraft:iron_ingot"],
                         ["minecraft:diamond", "minecraft:diamond"]],
