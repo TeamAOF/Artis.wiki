@@ -16,7 +16,7 @@ The key difference in an Artis recipe is the existence of the `catalyst` and `co
 As of 1.4.0, KubeJS support is not yet included. This section will be updated as support becomes available.
 
 ## Sample Code
-Both of these sample code sets will be for a table registered as `artis:test_table`.
+This sample code will be for a table registered as `artis:test_table`.
 
 At file `data/artis/recipes/crafting_test.json`:
 ```json
@@ -40,13 +40,4 @@ At file `data/artis/recipes/crafting_test.json`:
    },
    "cost": 10
  } 
-```
-
-At file `data/artis/tweakers/tweaker_test.js`:
-```js
-var TableTweaker = libcd.require("artis.ArtisTweaker@artis:test_table");
-
-TableTweaker.addShaped([["minecraft:iron_ingot", "minecraft:iron_ingot"],
-                        ["minecraft:diamond", "minecraft:diamond"]],
-                        "minecraft:diamond@4", "minecraft:diamond_pickaxe", 3);
 ```
