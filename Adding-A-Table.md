@@ -9,7 +9,10 @@ A standard config file would look like this:
       "width": 4,
       "height": 3,
       "generate_assets": true,
-      "color": "#7F76D1"
+      "color": "#7F76D1",
+      "settings": {
+        "non_opaque": true
+      }
     }
   }
 }
