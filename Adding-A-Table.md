@@ -7,7 +7,7 @@ Below are examples of two tables, showcasing various things you can define. Scro
   "tables": {
     "artis:test_table": {
       "width": 4,
-      "height": 4,
+      "height": 3,
       "generate_assets": true, // Automatically generates assets for a table based on a default model.
       "color": "#7F76D1", // The GUI and table-top color (for default assets). When not included, uses default GUI colors.
       "settings": {
@@ -19,7 +19,7 @@ Below are examples of two tables, showcasing various things you can define. Scro
       "type": "existing_block", // Sets the table to add Artis functionality to an existing block.
       "width": 3,
       "height": 3,
-      "normal_recipes": true // Adds supports for recipes for the vanilla crafting table. Otherwise it can only craft its own recipes.
+      "normal_recipes": true, // Adds supports for recipes for the vanilla crafting table. Otherwise it can only craft its own recipes.
       "catalyst_slot": 1 // Currently tables can only have one catalyst slot.
     }
   }
