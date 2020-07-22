@@ -1,18 +1,26 @@
 There are two locations where tables can be added. One is in the `config` folder of an instance, and the other is in the `static_data` folder of an instance or a mod. In either case, the file must be named `artis.json5` and be in the root directory of whichever folder it's in.
 
 ## Structure
-A standard config file would look like this:
+Here's an example of two tables, showcasing various things you can define about tables:
 ```json5
 {
   "tables": {
     "artis:test_table": {
       "width": 4,
-      "height": 3,
-      "generate_assets": true,
-      "color": "#7F76D1",
+      "height": 4,
+      "generate_assets": true, // Automatically generates assets for a table based on a default model.
+      "color": "#7F76D1", // The GUI and table-top color (for default assets). When not included, uses default GUI colors.
       "settings": {
-        "non_opaque": true
+        "material": "wood",
+        "non_opaque": true // This is important to not be able to see through the world at the base.
       }
+    },
+    "minecraft:fletching_table": {
+      "type": "existing_block", // Sets the table to add Artis functionality to an existing block.
+      "width": 3,
+      "height": 3,
+      "normal_recipes": true // Adds supports for recipes for the vanilla crafting table. Otherwise it can only craft its own recipes.
+      "catalyst_slot": 1 // Currently tables can only have one catalyst slot.
     }
   }
 }
