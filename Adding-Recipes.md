@@ -12,6 +12,9 @@ The `type` field in a recipe JSON will be the ID of the table immediately append
 
 The key difference in an Artis recipe is the existence of the `catalyst` and `cost` fields. The `catalyst` field takes a standard ingredient, and `cost` takes a number. These are used for the catalyst and its cost as described above.
 
+## KubeJS Support
+As of 1.4.0, KubeJS support is not yet included. This section will be updated as support becomes available.
+
 ## Sample Code
 Both of these sample code sets will be for a table registered as `artis:test_table`.
 
