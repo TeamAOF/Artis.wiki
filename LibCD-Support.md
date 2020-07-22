@@ -1,0 +1,1 @@
+# LibCD Support has been removed from Artis past 1.4.0. This is due to the discontinuation of LibCD. Below is information on how to use LibCD for older versions, but I reccomend not relying on it.
