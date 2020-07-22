@@ -1,7 +1,7 @@
 There are two locations where tables can be added. One is in the `config` folder of an instance, and the other is in the `static_data` folder of an instance or a mod. In either case, the file must be named `artis.json5` and be in the root directory of whichever folder it's in.
 
 ## Structure
-Here's an example of two tables, showcasing various things you can define about tables:
+Below are examples of two tables, showcasing various things you can define. Scroll further down for more info on options for tables.
 ```json5
 {
   "tables": {
