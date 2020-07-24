@@ -36,6 +36,7 @@ The key of a table type object *must* be a valid Identifier. It will be used as 
 - `height`: How many rows the table will have. See note below. Required.
 - `generate_assets`: Whether Artis should generate a blockstate and model for the table. Optional; defaults to `false` if not present.
 - `color`: The color to be used for the table's GUI, and to be displayed on the generated model. Optional; defaults to having a vanilla-colored GUI and no color overlay on the model.
+- `block_entity`: Whether or not a table should have a block entity. Currently all this means is whether or not an item will keep it's contents inside when closed.
 - `catalyst_slot`: The amount of catalyst slots this table has. Currently can be only 0 or 1. Optional; defaults to `0` if not present.
 - `normal_recipes`: Whether a table should support normal vanilla crafting recipes. Optional; defaults to `false` if not present.
 - `settings`: The block settings this table's block should have. See below (not yet written). Optional; defaults to a copy of the vanilla crafting table's settings if not present.
