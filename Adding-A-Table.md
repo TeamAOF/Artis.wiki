@@ -8,6 +8,7 @@ Below are examples of two tables, showcasing various things you can define. Scro
     "artis:test_table": {
       "width": 4,
       "height": 3,
+      "block_entity": true, // Gives your block a block entity, meaning that items will stay in the table after closing the GUI.
       "generate_assets": true, // Automatically generates assets for a table based on a default model.
       "color": "#7F76D1", // The GUI and table-top color (for default assets). When not included, uses default GUI colors.
       "settings": {
