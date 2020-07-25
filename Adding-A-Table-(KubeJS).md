@@ -9,9 +9,9 @@ events.listen('artis.registry', function (event) {
 ```
 
 There are three methods for creating an Artis table with KubeJS:
-- `event.create` - used for creating a brand new Artis table.
-- `event.createExistingBlock` - used for adding an Artis table to an existing block.
-- `event.createExistingItem` - used for adding an Artis table to an existing block.
+- `event.create(name)` - used for creating a brand new Artis table.
+- `event.createExistingBlock(modid, name)` - used for adding an Artis table to an existing block.
+- `event.createExistingItem(modid, name)` - used for adding an Artis table to an existing block.
 
 You can call, for example, `event.create('machining_table')` in order to start creating a new table. This isn't enough for a table to be registered, however. A table **requires** dimensions in order to be registered. In order to do this, you simply append `.dimensions(width, height)` onto the create function.
 
