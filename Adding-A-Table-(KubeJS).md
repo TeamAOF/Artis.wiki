@@ -1,6 +1,6 @@
 ## Adding a table with KubeJS
 
-Adding an Artis table to the game with KubeJS is quite simple. Adding a table is done with a startup script in the `kubejs/startup` folder. In it, you simply listen to the `artis.registry` event.
+Adding an Artis table to the game with KubeJS is easy. Adding a table is done with a startup script in the `kubejs/startup` folder. In it, you simply listen to the `artis.registry` event.
 
 ```
 events.listen('artis.registry', function (event) {
