@@ -13,7 +13,31 @@ The `type` field in a recipe JSON will be the ID of the table immediately append
 The key difference in an Artis recipe is the existence of the `catalyst` and `cost` fields. The `catalyst` field takes a standard ingredient, and `cost` takes a number. These are used for the catalyst and its cost as described above.
 
 ## KubeJS Support
-As of 1.4.0, KubeJS support is not yet included. This section will be updated as support becomes available.
+As of 1.4.3, KubeJS support is now available for creating recipes. In order to create a new recipes, make a new `.js` script in the `kubejs/data/modpack/kubejs/` folder. In there, you need to listen to the `recipes` event.
+
+```
+events.listen('recipes', function (event) {
+  // Register recipes here
+})
+```
+
+Inside of there, you can then register your recipes. In order to do this, you need to call `event.recipes.modid.tablename_shaped` or `event.recipes.modid.tablename_shapeless` for shaped and shapeless recipes respectively. From there, you then make the recipe like these examples:
+
+```
+events.listen('recipes', function (event) {
+  event.recipes.minecraft.fletching_table_shaped(item.of('minecraft:arrow', 8), [
+    'F',
+	'S',
+	'f'
+  ], {
+	F: 'minecraft:flint',
+	S: 'minecraft:stick',
+	f: 'minecraft:feather'
+  }, item.of("minecraft:string"), 1) // Last two parameters are catalyst and catalyst cost respectively.
+  
+  event.recipes.kubejs.skibby_shapeless(item.of('minecraft:ender_eye', 1), ['minecraft:ender_eye']) // Modid is kubejs for every non-existing table created with KubeJS.
+})
+```
 
 ## Sample Code
 This sample code will be for a table registered as `artis:test_table`.
